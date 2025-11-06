@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Napredna Zaštita - NetworkSecurity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>NetworkSecurity</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="osnove.html">Osnove Sigurnosti</a></li>
+                <li><a href="napredna.html" class="active">Napredna Zaštita</a></li>
+                <li><a href="mobilne.html">Mobilne Mreže & IoT</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>Napredne Tehnike Zaštite</h1>
+                <p>Enterprise rešenja i savremeni pristupi za zaštitu kritičnih bežičnih infrastruktura</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="content-grid">
+                    <div class="main-content">
+                        <h2>Enterprise Sigurnosne Arhitekture</h2>
+                        
+                        <div class="content-block">
+                            <h3>Mrežna Segmentacija</h3>
+                            <img src="network_segmentation_diagram.png" alt="Dijagram mrežne segmentacije" class="content-img">
+                            <p>Segmentacija mreže je kĺjučna strategija za ograničavanje lateralnog kretanja napadača u slučaju kompromitacije. U enterprise okruženjima, VLAN (Virtual Local Area Network) tehnologija omogućava logičko razdvajanje mreže na manje segmente.</p>
+                            
+                            <div class="feature-grid">
+                                <div class="feature">
+                                    <h4>VLAN Segmentacija</h4>
+                                    <p>Kreiranje zasebnih VLAN-ova za različite grupe korisnika (zaposleni, gosti, IoT uređaji, administratorski sistemi)</p>
+                                </div>
+                                <div class="feature">
+                                    <h4>Mikrosegmentacija</h4>
+                                    <p>Primena firewall pravila na nivou pojedinačnih radnih opterećenja ili čak procesa unutar sistema</p>
+                                </div>
+                                <div class="feature">
+                                    <h4>ACL (Access Control Lists)</h4>
+                                    <p>Definisanje preciznih pravila za kontrolu pristima između mrežnih segmenata</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-block">
+                            <h3>Zero Trust Arhitektura</h3>
+                            <img src="zero_trust_security.png" alt="Zero Trust arhitektura" class="content-img">
+                            <p>Zero Trust model podrazumeva "nikome ne veruj, uvek proveravaj" pristup gde se svaki zahtev tretira kao potencijalno rizičan, bez obzira da li dolazi iz unutar ili spoljašnje mreže.</p>
+                            
+                            <div class="zero-trust-principles">
+                                <h4>Principi Zero Trust Modela</h4>
+                                <ol>
+                                    <li>
+                                        <strong>Eksplicitna verifikacija</strong>
+                                        <p>Svaki pristup zahtev mora biti autentifikovan, autorizovan i šifrovan prema svim dostupnim podacima</p>
+                                    </li>
+                                    <li>
+                                        <strong>Princip najmanjeg privilegija</strong>
+                                        <p>Korisnicima se daje minimalan nivo pristupa potreban za obavljanje njihovih zadataka</p>
+                                    </li>
+                                    <li>
+                                        <strong>Pretpostavka kompromitacije</strong>
+                                        <p>Operacija se sprovodi kao da je mreža već kompromitovana, minimizirajući "blast radius" napada</p>
+                                    </li>
+                                </ol>
+                            </div>
+                        </div>
+
+                        <div class="content-block">
+                            <h3>Bežični IDS/IPS Sistemi</h3>
+                            <img src="IPS_IDS.png" alt="Bežični IDS/IPS sistem" class="content-img">
+                            <p>Bežični Intrusion Detection System (IDS) i Intrusion Prevention System (IPS) kontinuirano monitoriraju bežični saobraćaj tražeći sumnjive aktivnosti i poznate šablone napada.</p>
+                            
+                            <div class="comparison-table">
+                                <h4>Poređenje Bežičnih IDS/IPS Rešenja</h4>
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>Tip Sistema</th>
+                                            <th>Način Rada</th>
+                                            <th>Prednosti</th>
+                                            <th>Ograničenja</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Bežični IDS</td>
+                                            <td>Detekcija i alarmiranje</td>
+                                            <td>Ne utiče na performanse mreže</td>
+                                            <td>Ne sprečava napade aktivno</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Bežični IPS</td>
+                                            <td>Detekcija i blokiranje</td>
+                                            <td>Aktivno sprečava napade</td>
+                                            <td>Potencijal za lažno pozitivne alarme</td>
+                                        </tr>
+                                        <tr>
+                                            <td>AI-Enhanced IDS/IPS</td>
+                                            <td>Mašinsko učenje za anomalije</td>
+                                            <td>Detekcija nepoznatih pretnji</td>
+                                            <td>Kompleksnost implementacije</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="content-block">
+                            <h3>Gostujuce Mreže i Captive Portali</h3>
+                            <img src="captive_portal.png" alt="Captive portal za gostujuce mreže" class="content-img">
+                            <p>Implementacija sigurnih gostujućih mreža zahteva višeslojni pristup koji kombinuje tehničke kontrole, verifikaciju identiteta i praćenje uređaja.</p>
+                            
+                            <div class="guest-network-features">
+                                <h4>Elementi Sigurne Gostujuće Mreže</h4>
+                                <ul>
+                                    <li><strong>Stroga mrežna izolacija</strong> - Gostujući uređaji nemaju pristup internoj korporativnoj mreži</li>
+                                    <li><strong>Captive portal sa identifikacionim kontrolama</strong> - SMS verifikacija, email validacija ili socijalni login</li>
+                                    <li><strong>OWE (Opportunistic Wireless Encryption)</strong> - Automatsko uspostavljanje šifrovanih sesija bez potrebe za lozinkom</li>
+                                    <li><strong>Vremenski ograničen pristup</strong> - Automatsko prekidanje sesija nakon određenog vremena</li>
+                                    <li><strong>Kontrola propusnog opsega</strong> - Ograničavanje bandwidth-a po korisniku</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <aside class="sidebar">
+                        <div class="sidebar-widget">
+                            <h3>Enterprise Alati</h3>
+                            <ul class="tool-list">
+                                <li>RADIUS server za 802.1X autentifikaciju</li>
+                                <li>SIEM sistemi za analizu logova</li>
+                                <li>Bežični kontroleri sa centralizovanim upravljanjem</li>
+                                <li>Cloud-managed WiFi platforme</li>
+                                <li>Network Access Control (NAC) rešenja</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="sidebar-widget">
+                            <h3>Standardi i Okviri</h3>
+                            <ul class="standard-list">
+                                <li>NIST Cybersecurity Framework</li>
+                                <li>ISO/IEC 27000 serija standarda</li>
+                                <li>PCI DSS za bežične mreže</li>
+                                <li>CIS Controls za bežičnu sigurnost</li>
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>NetworkSecurity</h3>
+                    <p>Sveobuhvatan vodič kroz sigurnost bežičnih i mobilnih mreža</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Brzi Linkovi</h4>
+                    <ul>
+                        <li><a href="index.html">Početna</a></li>
+                        <li><a href="osnove.html">Osnove Sigurnosti</a></li>
+                        <li><a href="napredna.html">Napredna Zaštita</a></li>
+                        <li><a href="mobilne.html">Mobilne Mreže & IoT</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p>Email: 3010822@teslabg.edu.rs</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Lazar Tasic. Sva prava zadržana.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

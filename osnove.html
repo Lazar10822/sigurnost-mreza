@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osnove Sigurnosti - NetworkSecurity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>NetworkSecurity</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="osnove.html" class="active">Osnove Sigurnosti</a></li>
+                <li><a href="napredna.html">Napredna Zaštita</a></li>
+                <li><a href="mobilne.html">Mobilne Mreže & IoT</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>Osnove Bežične Sigurnosti</h1>
+                <p>Fundamentalni principi i neophodne prakse za zaštitu bežičnih mreža</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <div class="content-grid">
+                    <div class="main-content">
+                        <h2>Ključni Principi Bežične Zaštite</h2>
+                        
+                        <div class="content-block">
+                            <h3>Enkripcija Podataka</h3>
+                            <img src="sema_enkripcije_podataka.png" alt="Šema enkripcije podataka" class="content-img">
+                            <p>Enkripcija predstavlja temelj sigurnosti bežičnih komunikacija transformišući podatke u nečitljiv format za neovlašćene korisnike. Savremeni bežični standardi koriste napredne enkripcione protokole:</p>
+                            
+                            <div class="comparison-table">
+                                <h4>Poređenje Wi-Fi Sigurnosnih Protokola</h4>
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>Protokol</th>
+                                            <th>Godina</th>
+                                            <th>Ključne Karakteristike</th>
+                                            <th>Ranjivosti</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>WEP</td>
+                                            <td>1999</td>
+                                            <td>RC4 enkripcija, statički ključevi</td>
+                                            <td>Kritično ranjiv, lako probijanje</td>
+                                        </tr>
+                                        <tr>
+                                            <td>WPA</td>
+                                            <td>2003</td>
+                                            <td>TKIP, dinamički ključevi</td>
+                                            <td>Ranjiv na napade rečnikom</td>
+                                        </tr>
+                                        <tr>
+                                            <td>WPA2</td>
+                                            <td>2004</td>
+                                            <td>AES enkripcija, CCMP</td>
+                                            <td>KRACK napadi (2017)</td>
+                                        </tr>
+                                        <tr>
+                                            <td>WPA3</td>
+                                            <td>2018</td>
+                                            <td>SAE, 192-bit šifarski suite</td>
+                                            <td>Ograničeni napadi dizajnom</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            
+                            <p>WPA3 (Wi-Fi Protected Access 3) uvodi Simultaneous Authentication of Equals (SAE) koji zamenjuje deljeni ključ iz WPA2, eliminišući ranjivost na napade rečnikom i osiguravajući jaču zaštitu čak i sa slabijim lozinkama.</p>
+                        </div>
+
+                        <div class="content-block">
+                            <h3>Konfiguracija Bežičnog Rutera</h3>
+                            <img src="wireless_router_configuration.png" alt="Konfiguracija bežičnog rutera" class="content-img">
+                            <p>Pravilna konfiguracija bežičnog pristupnog tačke je kritična za mrežnu sigurnost. Evo neophodnih koraka:</p>
+                            
+                            <div class="step-guide">
+                                <div class="step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-content">
+                                        <h4>Promena Podrazumevanih Akreditive</h4>
+                                        <p>Podrazumevano korisničko ime i lozinka za administratorski interfejs su dobro poznati napadačima. Ovo je prvi korak koji treba preduzeti pri postavljanju novog uređaja.</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-content">
+                                        <h4>Onemogućavanje SSID Broadcast-a</h4>
+                                        <p>SSID (Service Set Identifier) je ime vaše bežične mreže. Onemogućavanjem emitovanja SSID-a, mreža postaje "skrivena" i ne pojavljuje se na listi dostupnih mreži običnim korisnicima.</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-content">
+                                        <h4>Filtriranje MAC Adresa</h4>
+                                        <p>MAC (Media Access Control) adresa je jedinstveni identifikator svakog mrežnog uređaja. Konfigurisanjem dozvoljene liste MAC adresa, samo unapred odobreni uređaji se mogu povezati na mrežu.</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number">4</div>
+                                    <div class="step-content">
+                                        <h4>Onemogućavanje WPS</h4>
+                                        <p>Wi-Fi Protected Setup (WPS) omogućava jednostavno povezivanje uređaja, ali poseduje ozbiljne sigurnosne propuste koji omogućavaju napadačima da dobiju pristup mreži.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-block">
+                            <h3>Autentifikacija i Autorizacija</h3>
+                            <img src="two_factor_authentiacation.png" alt="Proces autentifikacije" class="content-img">
+                            <p>Dvofaktorska autentifikacija (2FA) dodaje dodatni sloj sigurnosti procesu prijave. Pored korisničkog imena i lozinke, zahteva se i privremeni kod generisan autentifikacionom aplikacijom.</p>
+                            
+                            <p>Za enterprise okruženja, implementacija 802.1X standarda omogućava centralizovanu autentifikaciju putem RADIUS servera, što je znatno bezbednije od deljenih statičkih lozinki.</p>
+                        </div>
+                    </div>
+
+                    <aside class="sidebar">
+                        <div class="sidebar-widget">
+                            <h3>Brzi Saveti</h3>
+                            <ul class="tip-list">
+                                <li>Uvek koristite najnoviju verziju firmware za ruter</li>
+                                <li>Onemogućite UPnP ako ga ne koristite</li>
+                                <li>Redovno menjajte lozinke za administratorski pristup</li>
+                                <li>Koristite jaku lozinku od najmanje 12 karaktera</li>
+                                <li>Onemogućite daljinsko upravljanje ako nije neophodno</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="sidebar-widget">
+                            <h3>Česte Greške</h3>
+                            <ul class="mistake-list">
+                                <li>Korišćenje podrazumevanih akreditive</li>
+                                <li>Slaba lozinka za Wi-Fi mrežu</li>
+                                <li>Neažuriran firmware uređaja</li>
+                                <li>Omogućen WPS</li>
+                                <li>Otvorena mreža bez lozinke</li>
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>NetworkSecurity</h3>
+                    <p>Sveobuhvatan vodič kroz sigurnost bežičnih i mobilnih mreža</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Brzi Linkovi</h4>
+                    <ul>
+                        <li><a href="index.html">Početna</a></li>
+                        <li><a href="osnove.html">Osnove Sigurnosti</a></li>
+                        <li><a href="napredna.html">Napredna Zaštita</a></li>
+                        <li><a href="mobilne.html">Mobilne Mreže & IoT</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kontakt</h4>
+                    <p>Email: 3010822@teslabg.edu.rs</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Lazar Tasic. Sva prava zadržana.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
